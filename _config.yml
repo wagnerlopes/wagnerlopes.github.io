@@ -20,15 +20,18 @@ primarylinks:
 
 #Any buzzword skills you want to include
 skills:
- - Java
- - JavaScript
+ - Apache Maven
+ - Bootstrap 
+ - Java Language
+ - JavaScript Language
  - JPA
- - Oracle
- - Maven
- - Rest API
+ - Leafleet
+ - Oracle Database
+ - Restful Services API
  - Spring Boot
  - Spring MVC
  - SQL
+ - Thymeleaf
  
 #Blogfeed is optional - including this will add JS to call the feed and populate blog list
 #blogfeed: http://wagnerlopes.blogspot.com/feeds/posts/default
@@ -43,13 +46,13 @@ roles:
    employer: self-employed
    description: Owner Consultant.
  - title: Senior Arch and Programmer
-   start: 2001
-   end: 2025
+   start: 2000
+   end: 2026
    employer: Brazilian Army
    description: Java Programmer.
- - title: Oracle Programmer
+ - title: Oracle Developer / DBA
    start: 1995
-   end: 2001
+   end: 2000
    employer: Brazilian Army
    description: Oracle PL/SQL Programmer.
  - title: Artillery Officer
@@ -67,13 +70,13 @@ education:
    date: 1994
    school: Faculdades Associadas de São Paulo (FASP)
 
+ - level: Oracle Database Training
+   date: 1995
+   school: Oracle Parteners
+   
  - level: Java Programmer by Sun Microsystems
    date: 1999
-   school: SESC (Sun Microsystems)
-
- - level: Oracle Database Training
-   date: 2000
-   school: Oracle Parteners
+   school: SESC (By Sun Microsystems)
 
 #This section is optional (as is the image link below)
 #coursera:
@@ -97,6 +100,7 @@ education:
 github:
  - wagnerlopes/babilonia
  - wagnerlopes/macedonia
+ - wagnerlopes/patagonia
 
 #Stackoverflow flair is optional
 stackoverflow:
